@@ -1,0 +1,12 @@
+{
+  "file": "modded/profile.json",
+  "serial": 1796276230,
+  "gameVersion": "1.21.1",
+  "neoforge": "21.1.262",
+  "curseforgePack": {
+    "project": 1373378,
+    "file": 8846424
+  },
+  "jvmArgs": [],
+  "manifest": "modded/manifest.json"
+}

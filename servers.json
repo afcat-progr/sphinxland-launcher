@@ -1,0 +1,25 @@
+{
+  "file": "servers.json",
+  "serial": 1796276230,
+  "servers": [
+    {
+      "id": "sphinxland",
+      "name": "Сфинксляндия",
+      "subtitle": "Приватный сервер Minecraft",
+      "host": "185.9.145.230",
+      "port": 32696,
+      "profile": "profile.json",
+      "folder": "game"
+    },
+    {
+      "id": "modded",
+      "name": "StoneBlock 4",
+      "subtitle": "Модовый сервер",
+      "host": "185.9.145.86",
+      "port": 32334,
+      "profile": "modded/profile.json",
+      "folder": "servers/modded",
+      "auth": true
+    }
+  ]
+}
