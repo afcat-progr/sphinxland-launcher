@@ -1,6 +1,38 @@
 {
   "file": "modded/manifest.json",
-  "serial": 1796276230,
-  "mods": [],
-  "curseforge": {}
+  "serial": 1796394898,
+  "mods": [
+    {
+      "name": "Simple Voice Chat",
+      "description": "Голосовой чат: говорить — Caps Lock, настройки — V",
+      "projectId": "9eGKb6K1",
+      "icon": "icons/simple-voice-chat.png",
+      "optional": false,
+      "pins": {
+        "modrinth": [
+          {
+            "project": "9eGKb6K1",
+            "version": "2s7zUspF",
+            "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+            "size": 4918442,
+            "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad"
+          }
+        ],
+        "curseforge": [
+          {
+            "project": 416089,
+            "file": 8601207,
+            "name": "voicechat-neoforge-1.21.1-2.6.22.jar",
+            "url": "https://edge.forgecdn.net/files/8601/207/voicechat-neoforge-1.21.1-2.6.22.jar",
+            "size": 4918442,
+            "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0"
+          }
+        ]
+      }
+    }
+  ],
+  "curseforge": {
+    "9eGKb6K1": 416089
+  }
 }
